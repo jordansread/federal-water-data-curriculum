@@ -1,0 +1,51 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Additional Federal water data"
+description: >-
+  Short tours of more federal water data: the SWOTViz viewer, SWOT discharge estimates and AORC precipitation.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-04
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+source_files: 03_additional_data.md
+
+# Teach
+concepts: [Precipitation, Streamflow Measurement, remote sensing]
+objectives:
+  - not_stated
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading with code examples
+prerequisites:
+  - some Python experience
+  - a free NASA Earthdata Login, for SWOT discharge
+time: not_stated
+answers: none; the page has no exercise
+
+# Hydrology
+place: Skagit River near Mount Vernon, Washington (precipitation example)
+scale: one 1 km grid cell (precipitation); continental files (SWOT discharge)
+data:
+  kind: real
+  period: 2022-12-01/2022-12-31      # precipitation example
+  variables: [precipitation, discharge estimates]
+  doi: 10.5067/SWOT-SOS-RD3      # SWOT discharge; none given for the precipitation data
+software: {language: Python, packages: [earthaccess, xarray, fsspec, pyproj, matplotlib]}
+
+# Remix
+based_on:
+  - "Collecting and Manipulating AORC Data, by Tony Castronova, Irene Garousi-Nejad, Danielle Tijerina-Kreuzer and Abner Bogan, CUAHSI notebooks (GPL-3.0): https://github.com/CUAHSI/notebooks/tree/develop/Data%20Access%20Examples/AORC%20-%20Data%20Collection%20and%20Manipulation%20Primer"
+  - "SWOT - Visualizing SOS Discharge with Xarray, CUAHSI notebooks (GPL-3.0): https://github.com/CUAHSI/notebooks/tree/develop/Data%20Access%20Examples/SWOT%20-%20Visualizing%20SOS%20Discharge%20with%20Xarray"
+  - "SWOT - Compare Observed and SoS Discharge, CUAHSI notebooks (GPL-3.0): https://github.com/CUAHSI/notebooks/tree/develop/Data%20Access%20Examples/SWOT%20-%20Compare%20Observed%20and%20SoS%20Discharge"
+part_of: ../learning-resource.yml
+position: Module 4 (Federal Water Data Synthesis), lesson 3
+needs: [../images/m04/]
+
+# Curate
+last_tested: not_stated
+used_in: not taught in the November 2026 pilot
+filled_in_by_curator: [description, concepts, type, scale]

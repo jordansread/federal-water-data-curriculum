@@ -1,0 +1,56 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Retrieve NOAA NWM data"
+description: >-
+  Find the model reach for a river, then retrieve today's streamflow forecast and forecasts archived from a past flood.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-05
+language: en
+copies:
+  - https://www.hydroshare.org/resource/1e6700fb49ca4aa2ba372fe11b093ace/data/contents/Python_notebooks/module-03_lesson-02_retrieve-noaa-nwm-data.ipynb      # notebook version
+
+# Reuse
+license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+source_files: 02_access_noaa_nwm.md
+
+# Teach
+concepts: [Modeling, Floods, streamflow forecasting, web APIs]
+objectives:
+  - Retrieve NOAA NWM data for a location of interest
+  - Describe what comes back using the course's shared concepts
+  - Choose an access pattern that scales with your question
+level: graduate students, postdocs, early-career researchers and professionals
+type: coding lesson with an exercise
+prerequisites:
+  - some Python experience
+time: 90-minute session, including a 12-minute exercise
+answers: an example answer is on the page and in the notebook
+
+# Hydrology
+place:
+  - Ohio River at Louisville, Kentucky (worked example)
+  - Willamette River at Salem, Oregon (exercise)
+scale: river reaches of the NHDPlus network
+data:
+  kind: model output
+  period: forecasts issued 2025-04-06, 2026-02-25 and on the day the code runs
+  variables: [streamflow]
+  doi: none
+methods: [finding a reach ID with the USGS NLDI, forecasts from the NOAA NWM API, archived forecasts with hydrotools, reading cloud files with kerchunk references]
+software: {language: Python 3.14, environment: ../environments/m03-nwm.yml}
+
+# Remix
+based_on:
+  - "OWPHydroTools NWM Client README, NOAA-OWP (Apache-2.0): https://github.com/NOAA-OWP/hydrotools/tree/main/python/nwm_client"
+changes: the hydrotools example is adapted from that README
+part_of: ../learning-resource.yml
+position: Module 3 (Federal Water Data Access & Retrieval), lesson 2
+needs: [../environments/m03-nwm.yml, ../images/m03/]
+
+# Curate
+last_tested: not_stated
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [description, concepts, type, scale, methods]

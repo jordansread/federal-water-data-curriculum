@@ -1,0 +1,37 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Data Management"
+description: >-
+  Data management plans, what reproducibility means, and three simple approaches you can start using today.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-10-28
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: none, figures: "GPL-3.0-only, except The Turing Way illustration (CC-BY-4.0)", data: none}
+source_files: 02_data_management.md
+
+# Teach
+concepts: [data management, reproducibility, metadata]
+objectives:
+  - Explain what reproducibility means in this course, how it relates to replicability, and why it is a continuum rather than all-or-nothing
+  - "Apply three simple data management approaches: project organization, machine-readable data and documentation"
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading with a short exercise
+prerequisites: none stated
+time: part of a 90-minute session on Module 1
+answers: an example answer is on the page
+
+# Remix
+based_on:
+  - Illustration by The Turing Way Community and Scriberia (CC-BY-4.0), https://zenodo.org/records/13882307
+part_of: ../learning-resource.yml
+position: Module 1 (Data Best Practices in Water Research), lesson 2
+needs: [../images/m01/]
+
+# Curate
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [concepts, objectives, type]

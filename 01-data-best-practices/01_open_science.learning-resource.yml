@@ -1,0 +1,36 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Open Science"
+description: >-
+  What open science is, the FAIR and CARE principles, common barriers, and practical ways to start.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-10-23
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: none, figures: none, data: none}
+source_files: 01_open_science.md
+
+# Teach
+concepts: [open science, FAIR principles, CARE principles]
+objectives:
+  - Describe open science as a spectrum that covers both research products and the processes behind them, and recognize that definitions vary
+  - Explain the FAIR principles, how FAIR differs from open, and why the CARE principles are an important check on any project's data sources
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading with a short exercise
+prerequisites: none stated
+time: part of a 90-minute session on Module 1
+answers: an example answer is on the page
+
+# Remix
+based_on: none
+part_of: ../learning-resource.yml
+position: Module 1 (Data Best Practices in Water Research), lesson 1
+needs: none
+
+# Curate
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [concepts, objectives, type]

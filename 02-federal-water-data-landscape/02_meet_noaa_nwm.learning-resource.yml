@@ -1,0 +1,46 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Meet NOAA NWM"
+description: >-
+  How the National Water Model simulates and forecasts streamflow, its configurations, where and when output is available, and its limits.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-05
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+source_files: 02_meet_noaa_nwm.md
+
+# Teach
+concepts: [Modeling, Floods, streamflow forecasting]
+objectives:
+  - Characterize the NOAA NWM river data product, including relevant variables, derivation, spatial and temporal resolution, and known limitations
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading
+prerequisites: none stated
+time: part of a 120-minute session on Module 2
+answers: none; the page has no exercise
+
+# Hydrology
+place: Ohio River at Louisville, Kentucky (example figure)
+scale: river reaches of the NHDPlus network; national coverage
+data:
+  kind: model output
+  period: forecasts issued 2025-04-03 00:00 UTC, with the model's analysis before and after      # example figure
+  variables: [streamflow]
+  doi: none
+software: {language: Python, environment: ../environments/m03-nwm.yml}      # only to redraw the figure
+
+# Remix
+based_on: none
+part_of: ../learning-resource.yml
+position: Module 2 (Federal Water Data Landscape), lesson 2
+needs: [../images/m02/]
+
+# Curate
+last_tested: not_stated
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [description, concepts, objectives, type, scale]

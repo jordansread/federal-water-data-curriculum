@@ -1,0 +1,46 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Meet NASA SWOT"
+description: >-
+  What the SWOT satellite measures on rivers, how the data are made, where and when they are available, and their limits.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-06
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+source_files: 01_meet_nasa_swot.md
+
+# Teach
+concepts: [Streamflow Measurement, remote sensing, water surface elevation]
+objectives:
+  - Characterize the NASA SWOT river data product, including relevant variables, derivation, spatial and temporal resolution, and known limitations
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading
+prerequisites: none stated
+time: part of a 120-minute session on Module 2
+answers: none; the page has no exercise
+
+# Hydrology
+place: Ohio River at Louisville, Kentucky (example figure)
+scale: river reaches of about 10 km; global coverage
+data:
+  kind: real
+  period: 2025-01-01/2026-10-01      # example figure
+  variables: [water surface elevation, river width, slope, water area]
+  doi: 10.5067/SWOT-RIVERSP-D
+software: {language: Python, packages: [pandas, requests, matplotlib]}      # only to redraw the figure
+
+# Remix
+based_on: none
+part_of: ../learning-resource.yml
+position: Module 2 (Federal Water Data Landscape), lesson 1
+needs: [../images/m02/]
+
+# Curate
+last_tested: not_stated
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [description, concepts, objectives, type, scale]

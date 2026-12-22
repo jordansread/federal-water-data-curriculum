@@ -1,0 +1,58 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Retrieve NASA SWOT data"
+description: >-
+  Find the SWOT files that cover a river, download them, and pull a water surface elevation time series for one river reach.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-10
+language: en
+copies:
+  - https://www.hydroshare.org/resource/1e6700fb49ca4aa2ba372fe11b093ace/data/contents/Python_notebooks/module-03_lesson-01_retrieve-nasa-swot-data.ipynb      # notebook version
+
+# Reuse
+license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+source_files: 01_access_nasa_swot.md
+
+# Teach
+concepts: [Streamflow Measurement, Floods, remote sensing, web APIs]
+objectives:
+  - Retrieve NASA SWOT data for a location of interest
+  - Describe what comes back using the course's shared concepts
+  - Choose an access pattern that scales with your question
+level: graduate students, postdocs, early-career researchers and professionals
+type: coding lesson with an exercise
+prerequisites:
+  - some Python experience
+  - a free NASA Earthdata Login
+time: 90-minute session, including a 12-minute exercise
+answers: an example answer is on the page and in the notebook
+
+# Hydrology
+place:
+  - Ohio River at Louisville, Kentucky (worked example)
+  - Willamette River at Salem, Oregon (exercise)
+  - Mississippi River headwaters, Minnesota (a check that shows a river with no SWOT reaches)
+scale: river reaches of about 10 km
+data:
+  kind: real
+  period: [2025-03-15/2025-05-15, 2026-02-01/2026-03-31]      # worked example, exercise
+  variables: [water surface elevation, river width, water area, quality flags]
+  doi: [10.5067/SWOT-RIVERSP-D, 10.5067/SWOT-RASTER-D]
+methods: [search by place and date with earthaccess, file download, time series with hydrocron, reading quality flags]
+software: {language: Python 3.14, environment: ../environments/m03-swot.yml}
+
+# Remix
+based_on:
+  - "SWOT - River Longitudinal Profiles for Water Resources, by Mike Durand with contributions from Bidhya Yadav, CUAHSI notebooks (GPL-3.0): https://www.hydroshare.org/resource/1e5dff3ab72440d2a4e3942326ada5a4/"
+changes: get_reach_timeseries adapts PullReachTimeseries from that notebook
+part_of: ../learning-resource.yml
+position: Module 3 (Federal Water Data Access & Retrieval), lesson 1
+needs: [../environments/m03-swot.yml, ../images/m03/]
+
+# Curate
+last_tested: not_stated
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [concepts, type, scale, methods]

@@ -1,0 +1,39 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Comparative overview of Federal data products"
+description: >-
+  Compare SWOT, NWM and WDFN river data side by side, and see which product suits which question.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-11-06
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: none, figures: none, data: none}
+source_files: 01_comparative_overview.md
+
+# Teach
+concepts: [Streamflow Measurement, Modeling, data comparison]
+objectives:
+  - Compare SWOT, NWM and WDFN river data by spatial coverage, temporal availability, accuracy and quality information, using the course's shared concepts
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading
+prerequisites: none stated
+time: not_stated
+answers: none; the page has no exercise
+
+# Hydrology
+place: none      # general comparison
+data: {kind: none}
+
+# Remix
+based_on: none
+part_of: ../learning-resource.yml
+position: Module 4 (Federal Water Data Synthesis), lesson 1
+needs: none
+
+# Curate
+used_in: CUAHSI course pilot, November 2026 (the comparison table only)
+filled_in_by_curator: [description, concepts, objectives, type]

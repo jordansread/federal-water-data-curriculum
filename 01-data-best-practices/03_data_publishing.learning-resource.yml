@@ -1,0 +1,35 @@
+# DRAFT metadata record. Field notes are at the top of ../learning-resource.yml
+
+# Identify
+id: not_stated
+title: "Data Publishing"
+description: >-
+  FAIR in action, choosing a repository (with a closer look at HydroShare), publishing derived data, and peer review of data and code.
+authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
+version: pilot-2026-11
+date: 2026-10-28
+language: en
+
+# Reuse
+license: {text: GPL-3.0-only, code: none, figures: none, data: none}
+source_files: 03_data_publishing.md
+
+# Teach
+concepts: [data publishing, data repositories, licensing, FAIR principles]
+objectives:
+  - Choose a suitable repository, and decide whether to publish derived data as a snapshot of the values or as a recipe for recreating them
+level: graduate students, postdocs, early-career researchers and professionals
+type: reading with a short exercise
+prerequisites: none stated
+time: part of a 90-minute session on Module 1
+answers: an example answer is on the page
+
+# Remix
+based_on: none
+part_of: ../learning-resource.yml
+position: Module 1 (Data Best Practices in Water Research), lesson 3
+needs: none
+
+# Curate
+used_in: CUAHSI course pilot, November 2026
+filled_in_by_curator: [concepts, objectives, type]
