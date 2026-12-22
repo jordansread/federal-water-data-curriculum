@@ -7,23 +7,27 @@ description: >-
   Find the SWOT files that cover a river, download them, and pull a water surface elevation time series for one river reach.
 authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
 version: pilot-2026-11
-date: 2026-11-10
+version_date: 2026-11-10
 language: en
+url: https://cuahsi.github.io/federal-water-data-curriculum/access-nasa-swot/
+url_type: URL
 copies:
   - https://www.hydroshare.org/resource/1e6700fb49ca4aa2ba372fe11b093ace/data/contents/Python_notebooks/module-03_lesson-01_retrieve-nasa-swot-data.ipynb      # notebook version
 
 # Reuse
 license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+access_cost: "no"
 source_files: 01_access_nasa_swot.md
 
 # Teach
-concepts: [Streamflow Measurement, Floods, remote sensing, web APIs]
-objectives:
+keywords: [Streamflow Measurement, Floods, remote sensing, web APIs]
+learning_outcomes:
   - Retrieve NASA SWOT data for a location of interest
   - Describe what comes back using the course's shared concepts
   - Choose an access pattern that scales with your question
-level: graduate students, postdocs, early-career researchers and professionals
-type: coding lesson with an exercise
+target_group: [graduate students, postdocs, early-career researchers, professionals]
+expertise_level: intermediate Python, limited hydrologic-data experience
+learning_resource_type: coding lesson with an exercise
 prerequisites:
   - some Python experience
   - a free NASA Earthdata Login
@@ -45,14 +49,19 @@ methods: [search by place and date with earthaccess, file download, time series 
 software: {language: Python 3.14, environment: ../environments/m03-swot.yml}
 
 # Remix
-based_on:
+isBasedOn:
   - "SWOT - River Longitudinal Profiles for Water Resources, by Mike Durand with contributions from Bidhya Yadav, CUAHSI notebooks (GPL-3.0): https://www.hydroshare.org/resource/1e5dff3ab72440d2a4e3942326ada5a4/"
-changes: get_reach_timeseries adapts PullReachTimeseries from that notebook
-part_of: ../learning-resource.yml
+  - "PO.DAAC Cookbook, Hydrocron tutorials (Apache-2.0): https://doi.org/10.5281/zenodo.10530664"
+changes: get_reach_timeseries adapts PullReachTimeseries from the CUAHSI notebook; acknowledgements.md calls the Cookbook foundational for the hydrocron data access
+citation:      # main sources; full list in ../references/m03-01_access_nasa_swot.md
+  - "Hydrocron documentation, PO.DAAC: https://podaac.github.io/hydrocron/"
+  - "earthaccess documentation: https://earthaccess.readthedocs.io/en/latest/"
+  - "earthaccess tech spotlight, NASA Openscapes: https://nasa-openscapes.github.io/news/2024-03-04-earthaccess-tech-spotlight/"
+isPartOf: ../learning-resource.yml
 position: Module 3 (Federal Water Data Access & Retrieval), lesson 1
 needs: [../environments/m03-swot.yml, ../images/m03/]
 
 # Curate
 last_tested: not_stated
 used_in: CUAHSI course pilot, November 2026
-filled_in_by_curator: [concepts, type, scale, methods]
+filled_in_by_curator: [keywords, learning_resource_type, scale, methods, access_cost, isBasedOn, citation]

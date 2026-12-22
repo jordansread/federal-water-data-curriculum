@@ -3,7 +3,12 @@
 # It describes the course so instructors can find it, judge whether it fits a class, and see what they may reuse.
 # Each lesson has its own record beside its page: <lesson>.learning-resource.yml
 #
-# - Field names extend schema.org's LearningResource. This is a trial format, not a standard.
+# - The basic field names are the 14 elements of the Research Data Alliance's minimal metadata set for learning resources
+#   (https://doi.org/10.15497/RDA00073): title, description, authors, language, keywords, version_date, license, url, url_type,
+#   access_cost, target_group, expertise_level, learning_resource_type, learning_outcomes.
+# - isBasedOn, isPartOf and citation are schema.org's names. isBasedOn: code, text, figures, examples or ideas this material
+#   adapts. citation: the main sources it was written from but does not adapt; the references/ folder has the full lists.
+# - The other fields, including the hydrology ones, are a trial, not a standard.
 # - not_stated: the course files don't say. The authors are the best source.
 # - filled_in_by_curator: fields worded or chosen while drafting this record, not taken from the course. Please check them.
 # - Title, authors, version and license should match CITATION.cff.
@@ -20,10 +25,11 @@ authors:
   - {name: Kaysa Vaarre-Lamoureux, affiliation: CUAHSI, orcid: not_stated}
   - {name: Abner Bogan, affiliation: CUAHSI, orcid: not_stated}
 version: pilot-2026-11
-date: 2026-11-23                      # last change to the dev branch before this record
+version_date: 2026-11-23              # last change to the dev branch before this record
 language: en
+url: https://cuahsi.github.io/federal-water-data-curriculum/
+url_type: URL
 copies:
-  - https://cuahsi.github.io/federal-water-data-curriculum/      # lessons
   - https://github.com/CUAHSI/federal-water-data-curriculum      # source
   - https://www.hydroshare.org/resource/1e6700fb49ca4aa2ba372fe11b093ace/      # notebooks
 
@@ -33,20 +39,22 @@ license:                              # from LICENSE; the HydroShare resource sa
   code: GPL-3.0-only
   figures: GPL-3.0-only               # borrowed figures keep their own terms
   data: not_stated                    # the code gets data from the agencies when it runs
+access_cost: "no"
 source_files: https://github.com/CUAHSI/federal-water-data-curriculum
 permission_contact: Lindsay Platt     # the contact in CITATION.cff
 
 # Teach
-concepts: [Streamflow Measurement, Floods, Modeling, open science, data management, reproducibility]
-objectives:
+keywords: [Streamflow Measurement, Floods, Modeling, open science, data management, reproducibility]
+learning_outcomes:
   - Explain open science, FAIR principles, and reproducibility best practices, and their benefits to science products and the science community
   - Outline the key elements of a data management plan and articulate the benefits of publishing scientific data in an appropriate repository
   - Characterize the river data products from NASA SWOT, NOAA NWM, and USGS WDFN
   - Adapt provided Python scripts to retrieve data from NASA SWOT, NOAA NWM, and USGS WDFN using their recommended APIs and libraries
   - Select the most appropriate programmatic approach for downloading data at large temporal and spatial scales for different hydrologic applications
   - Compare and describe the capabilities and limitations of NASA SWOT, NOAA NWM, and USGS WDFN data for a single flood event
-level: graduate students, postdocs, early-career researchers and professionals      # from the HydroShare description
-type: online course
+target_group: [graduate students, postdocs, early-career researchers, professionals]      # from the HydroShare description
+expertise_level: intermediate Python, limited hydrologic-data experience      # from STYLE_GUIDE.md
+learning_resource_type: online course
 prerequisites:
   - some Python experience            # README; the style guide says intermediate Python
   - a free NASA Earthdata Login, for SWOT
@@ -68,10 +76,13 @@ data:
 software: {language: Python 3.14, environment: environments/}
 
 # Remix
-based_on:
-  - CUAHSI notebooks (GPL-3.0); see each lesson's record
-  - OWPHydroTools NWM Client README, NOAA-OWP (Apache-2.0)
-  - PO.DAAC Hydrocron tutorial by Brandi Downs, Nikki Tebaldi and Cassandra Nickles (idea for the Skagit example)
+isBasedOn:                            # each lesson's record says which parts
+  - "CUAHSI notebooks (GPL-3.0): https://github.com/CUAHSI/notebooks"
+  - "PO.DAAC Cookbook (Apache-2.0): https://doi.org/10.5281/zenodo.10530664"
+  - "OWPHydroTools NWM Client README, NOAA-OWP (Apache-2.0): https://github.com/NOAA-OWP/hydrotools/tree/main/python/nwm_client"
+  - "AGU Learning Workshop: Technical Skills for Publishing and Sharing Data and Code, by Kristina Vrouwenvelder and Lindsay Platt (CC-BY-4.0): https://zenodo.org/records/14271000"
+  - "Illustration by The Turing Way Community and Scriberia (CC-BY-4.0): https://zenodo.org/records/13882307"
+citation: references.md               # every source, by lesson
 parts: 4 modules, 12 lessons
 
 # Curate
@@ -79,4 +90,4 @@ reviewed_by: staff at NOAA, USGS and NASA; see acknowledgements.md
 last_tested: not_stated
 used_in: CUAHSI course pilot, November 2026
 funding: NSF award 2535162
-filled_in_by_curator: [description, concepts, type, scale, setting]
+filled_in_by_curator: [description, keywords, learning_resource_type, access_cost, isBasedOn, scale, setting]

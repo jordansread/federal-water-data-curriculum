@@ -7,31 +7,40 @@ description: >-
   Data management plans, what reproducibility means, and three simple approaches you can start using today.
 authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
 version: pilot-2026-11
-date: 2026-10-28
+version_date: 2026-10-28
 language: en
+url: https://cuahsi.github.io/federal-water-data-curriculum/data-management/
+url_type: URL
 
 # Reuse
 license: {text: GPL-3.0-only, code: none, figures: "GPL-3.0-only, except The Turing Way illustration (CC-BY-4.0)", data: none}
+access_cost: "no"
 source_files: 02_data_management.md
 
 # Teach
-concepts: [data management, reproducibility, metadata]
-objectives:
+keywords: [data management, reproducibility, metadata]
+learning_outcomes:
   - Explain what reproducibility means in this course, how it relates to replicability, and why it is a continuum rather than all-or-nothing
   - "Apply three simple data management approaches: project organization, machine-readable data and documentation"
-level: graduate students, postdocs, early-career researchers and professionals
-type: reading with a short exercise
+target_group: [graduate students, postdocs, early-career researchers, professionals]
+expertise_level: intermediate Python, limited hydrologic-data experience
+learning_resource_type: reading with a short exercise
 prerequisites: not_stated
 time: part of a 90-minute session on Module 1
 answers: an example answer is on the page
 
 # Remix
-based_on:
+isBasedOn:
   - Illustration by The Turing Way Community and Scriberia (CC-BY-4.0), https://zenodo.org/records/13882307
-part_of: ../learning-resource.yml
+citation:      # main sources; full list in ../references/m01-02_data_management.md
+  - "Guide for Reproducible Research, The Turing Way: https://book.the-turing-way.org/reproducible-research/reproducible-research"
+  - "Training, DataONE: https://www.dataone.org/training/"
+  - "Coding strategies for building robust and reproducible water data analyses, by Lindsay Platt: https://youtu.be/74GjxHnhlr0"
+  - "Data Management Plan guide, by Kimberlee Wong, CUAHSI: https://www.cuahsi.org/uploads/pages/doc/DMP_guide_digital.pdf"
+isPartOf: ../learning-resource.yml
 position: Module 1 (Data Best Practices in Water Research), lesson 2
 needs: [../images/m01/]
 
 # Curate
 used_in: CUAHSI course pilot, November 2026
-filled_in_by_curator: [concepts, objectives, type]
+filled_in_by_curator: [keywords, learning_outcomes, learning_resource_type, access_cost, isBasedOn, citation]

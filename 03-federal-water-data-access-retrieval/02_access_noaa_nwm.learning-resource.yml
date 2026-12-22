@@ -7,23 +7,27 @@ description: >-
   Find the model reach for a river, then retrieve today's streamflow forecast and forecasts archived from a past flood.
 authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
 version: pilot-2026-11
-date: 2026-11-05
+version_date: 2026-11-05
 language: en
+url: https://cuahsi.github.io/federal-water-data-curriculum/access-noaa-nwm/
+url_type: URL
 copies:
   - https://www.hydroshare.org/resource/1e6700fb49ca4aa2ba372fe11b093ace/data/contents/Python_notebooks/module-03_lesson-02_retrieve-noaa-nwm-data.ipynb      # notebook version
 
 # Reuse
 license: {text: GPL-3.0-only, code: GPL-3.0-only, figures: GPL-3.0-only, data: not_stated}
+access_cost: "no"
 source_files: 02_access_noaa_nwm.md
 
 # Teach
-concepts: [Modeling, Floods, streamflow forecasting, web APIs]
-objectives:
+keywords: [Modeling, Floods, streamflow forecasting, web APIs]
+learning_outcomes:
   - Retrieve NOAA NWM data for a location of interest
   - Describe what comes back using the course's shared concepts
   - Choose an access pattern that scales with your question
-level: graduate students, postdocs, early-career researchers and professionals
-type: coding lesson with an exercise
+target_group: [graduate students, postdocs, early-career researchers, professionals]
+expertise_level: intermediate Python, limited hydrologic-data experience
+learning_resource_type: coding lesson with an exercise
 prerequisites:
   - some Python experience
 time: 90-minute session, including a 12-minute exercise
@@ -43,14 +47,19 @@ methods: [finding a reach ID with the USGS NLDI, forecasts from the NOAA NWM API
 software: {language: Python 3.14, environment: ../environments/m03-nwm.yml}
 
 # Remix
-based_on:
+isBasedOn:
   - "OWPHydroTools NWM Client README, NOAA-OWP (Apache-2.0): https://github.com/NOAA-OWP/hydrotools/tree/main/python/nwm_client"
 changes: the hydrotools example is adapted from that README
-part_of: ../learning-resource.yml
+citation:      # main sources; full list in ../references/m03-02_access_noaa_nwm.md
+  - "National Water Model API documentation, NOAA: https://api.water.noaa.gov/nwm/v1/docs"
+  - "Network Linked Data Index documentation, USGS: https://api.water.usgs.gov/docs/nldi"
+  - "Using Kerchunk to make NOAA's National Water Model dataset more accessible, Element 84: https://element84.com/software-engineering/using-kerchunk-to-make-noaas-national-water-model-dataset-more-accessible/"
+  - "nwmurl, CIROH: https://github.com/CIROH-UA/nwmurl"
+isPartOf: ../learning-resource.yml
 position: Module 3 (Federal Water Data Access & Retrieval), lesson 2
 needs: [../environments/m03-nwm.yml, ../images/m03/]
 
 # Curate
 last_tested: not_stated
 used_in: CUAHSI course pilot, November 2026
-filled_in_by_curator: [description, concepts, type, scale, methods]
+filled_in_by_curator: [description, keywords, learning_resource_type, scale, methods, access_cost, isBasedOn, citation]

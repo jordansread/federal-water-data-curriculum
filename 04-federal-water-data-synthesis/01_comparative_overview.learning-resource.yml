@@ -7,19 +7,23 @@ description: >-
   Compare SWOT, NWM and WDFN river data side by side, and see which product suits which question.
 authors: [Lindsay Platt, Kimberlee Wong, Kaysa Vaarre-Lamoureux, Abner Bogan]      # the course authors; the page names none
 version: pilot-2026-11
-date: 2026-11-06
+version_date: 2026-11-06
 language: en
+url: https://cuahsi.github.io/federal-water-data-curriculum/comparative-overview/
+url_type: URL
 
 # Reuse
 license: {text: GPL-3.0-only, code: none, figures: none, data: none}
+access_cost: "no"
 source_files: 01_comparative_overview.md
 
 # Teach
-concepts: [Streamflow Measurement, Modeling, data comparison]
-objectives:
+keywords: [Streamflow Measurement, Modeling, data comparison]
+learning_outcomes:
   - Compare SWOT, NWM and WDFN river data by spatial coverage, temporal availability, accuracy and quality information, using the course's shared concepts
-level: graduate students, postdocs, early-career researchers and professionals
-type: reading
+target_group: [graduate students, postdocs, early-career researchers, professionals]
+expertise_level: intermediate Python, limited hydrologic-data experience
+learning_resource_type: reading
 prerequisites: not_stated
 time: not_stated
 answers: none; the page has no exercise
@@ -29,11 +33,17 @@ place: none      # general comparison
 data: {kind: none}
 
 # Remix
-based_on: none
-part_of: ../learning-resource.yml
+isBasedOn: not_stated
+citation:      # main sources; full list in ../references/m04-01_comparative_overview.md
+  - "PO.DAAC Cookbook, SWOT chapter: https://podaac.github.io/tutorials/quarto_text/SWOT.html"
+  - "Hydrocron documentation, PO.DAAC: https://podaac.github.io/hydrocron/"
+  - "About the National Water Model, NOAA: https://water.noaa.gov/about/nwm"
+  - "How streamflow is measured, USGS Water Science School: https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+  - "Gages through the ages, USGS Vizlab: https://labs.waterdata.usgs.gov/visualizations/gages-through-the-ages/index.html"
+isPartOf: ../learning-resource.yml
 position: Module 4 (Federal Water Data Synthesis), lesson 1
 needs: none
 
 # Curate
 used_in: CUAHSI course pilot, November 2026 (the comparison table only)
-filled_in_by_curator: [description, concepts, objectives, type]
+filled_in_by_curator: [description, keywords, learning_outcomes, learning_resource_type, access_cost, isBasedOn, citation]
